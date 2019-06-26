@@ -1,1 +1,0 @@
-* [Layout configuration](https://github.com/magestat/magento2-cookie-law-banner/wiki/)
